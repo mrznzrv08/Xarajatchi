@@ -1447,7 +1447,7 @@ function deleteTx(id){
   renderDashboard();
 }
 
-/* ---------- Quick-add: bus/metro transport (1700 so'm) ---------- */
+/* ---------- Quick-add: bus/metro transport (25s00 so'm) ---------- */
 function showToast(msg){
   const el = document.getElementById('toast');
   if(!el) return;
@@ -1457,7 +1457,7 @@ function showToast(msg){
   showToast._t = setTimeout(()=> el.classList.remove('show'), 1800);
 }
 function quickAddTransport(){
-  const amount = 1700;
+  const amount = 2500;
   const currency = 'UZS';
   const now = new Date();
   state.transactions.unshift({
